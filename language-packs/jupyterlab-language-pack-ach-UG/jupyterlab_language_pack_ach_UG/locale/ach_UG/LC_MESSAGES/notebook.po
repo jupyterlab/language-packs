@@ -12,7 +12,7 @@ msgstr ""
 "X-Crowdin-File-ID: 231\n"
 "Language-Team: Acholi\n"
 "Language: ach_UG\n"
-"PO-Revision-Date: 2026-12-15 14:06\n"
+"PO-Revision-Date: 2026-12-18 15:03\n"
 
 #: /packages/application-extension/schema/menus.json:/description /packages/application-extension/schema/menus.json:/title /packages/notebook-extension/schema/edit-notebook-metadata.json:/description /packages/notebook-extension/schema/edit-notebook-metadata.json:/title
 msgctxt "schema"
@@ -29,15 +29,35 @@ msgctxt "schema"
 msgid "Jupyter Notebook Pages"
 msgstr "crwdns15711:0crwdne15711:0"
 
-#: /packages/application-extension/schema/shell.json:/definitions/layout/properties/[\w-]+/properties/area/oneOf[0]/title
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[0]/title
+msgctxt "settings"
+msgid "Main"
+msgstr "crwdns31141:0crwdne31141:0"
+
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[1]/title
+msgctxt "settings"
+msgid "Top"
+msgstr "crwdns31143:0crwdne31143:0"
+
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[2]/title
+msgctxt "settings"
+msgid "Menu"
+msgstr "crwdns31145:0crwdne31145:0"
+
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[3]/title /packages/application-extension/schema/shell.json:/definitions/layout/properties/[\w-]+/properties/area/oneOf[0]/title
 msgctxt "settings"
 msgid "Left"
 msgstr "crwdns30681:0crwdne30681:0"
 
-#: /packages/application-extension/schema/shell.json:/definitions/layout/properties/[\w-]+/properties/area/oneOf[1]/title
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[4]/title /packages/application-extension/schema/shell.json:/definitions/layout/properties/[\w-]+/properties/area/oneOf[1]/title
 msgctxt "settings"
 msgid "Right"
 msgstr "crwdns30683:0crwdne30683:0"
+
+#: /packages/application-extension/schema/shell.json:/definitions/layout/patternProperties/[\w-]+/properties/area/oneOf[5]/title
+msgctxt "settings"
+msgid "Down"
+msgstr "crwdns31147:0crwdne31147:0"
 
 #: /packages/application-extension/schema/shell.json:/description
 msgctxt "schema"
@@ -355,184 +375,296 @@ msgctxt "schema"
 msgid "File Browser Widget"
 msgstr "crwdns15781:0crwdne15781:0"
 
-#: packages/application-extension/src/index.ts:1038
+#: packages/application-extension/src/index.ts:1029
+msgid "Show %1"
+msgstr "crwdns31149:0%1crwdne31149:0"
+
+#: packages/application-extension/src/index.ts:1034 packages/application-extension/src/index.ts:892
+msgid "Show %1 in the left sidebar"
+msgstr "crwdns15793:0%1crwdne15793:0"
+
+#: packages/application-extension/src/index.ts:1038 packages/application-extension/src/index.ts:1181
 msgid "Left Sidebar"
 msgstr "crwdns15799:0crwdne15799:0"
 
-#: packages/application-extension/src/index.ts:1040
+#: packages/application-extension/src/index.ts:1039 packages/application-extension/src/index.ts:897
+msgid "Show %1 in the right sidebar"
+msgstr "crwdns15795:0%1crwdne15795:0"
+
+#: packages/application-extension/src/index.ts:1040 packages/application-extension/src/index.ts:1183
 msgid "Right Sidebar"
 msgstr "crwdns15801:0crwdne15801:0"
 
-#: packages/application-extension/src/index.ts:1264
+#: packages/application-extension/src/index.ts:1044 packages/application-extension/src/index.ts:902
+msgid "Show %1 in the sidebar"
+msgstr "crwdns15797:0%1crwdne15797:0"
+
+#: packages/application-extension/src/index.ts:1264 packages/application-extension/src/index.ts:1410
 msgid "Toggle Zen Mode"
 msgstr "crwdns15803:0crwdne15803:0"
 
-#: packages/application-extension/src/index.ts:152
+#: packages/application-extension/src/index.ts:1437
+msgid "Mode"
+msgstr "crwdns31151:0crwdne31151:0"
+
+#: packages/application-extension/src/index.ts:152 packages/application-extension/src/index.ts:165
 msgid "Are you sure you want to exit Jupyter Notebook?\n\n"
 "Any unsaved changes will be lost."
 msgstr "crwdns15783:0crwdne15783:0"
 
-#: packages/application-extension/src/index.ts:358
+#: packages/application-extension/src/index.ts:358 packages/application-extension/src/index.ts:485
 msgid "Open JupyterLab"
 msgstr "crwdns15785:0crwdne15785:0"
 
-#: packages/application-extension/src/index.ts:372
+#: packages/application-extension/src/index.ts:372 packages/application-extension/src/index.ts:499 packages/tree-extension/src/index.ts:220
 msgid "File Browser"
 msgstr "crwdns15787:0crwdne15787:0"
 
-#: packages/application-extension/src/index.ts:453
+#: packages/application-extension/src/index.ts:453 packages/application-extension/src/index.ts:586
 msgid "Handle Local Link"
 msgstr "crwdns15933:0crwdne15933:0"
 
-#: packages/application-extension/src/index.ts:693
+#: packages/application-extension/src/index.ts:518 packages/application-extension/src/index.ts:522 packages/application-extension/src/index.ts:984 packages/application/src/panelhandler.ts:353
+msgid "View"
+msgstr "crwdns31153:0crwdne31153:0"
+
+#: packages/application-extension/src/index.ts:604
+msgid "Could not find path: %1"
+msgstr "crwdns31155:0%1crwdne31155:0"
+
+#: packages/application-extension/src/index.ts:606
+msgid "Cannot open"
+msgstr "crwdns31157:0crwdne31157:0"
+
+#: packages/application-extension/src/index.ts:693 packages/application-extension/src/index.ts:832
 msgid "Duplicate"
 msgstr "crwdns29326:0crwdne29326:0"
 
-#: packages/application-extension/src/index.ts:713
+#: packages/application-extension/src/index.ts:713 packages/application-extension/src/index.ts:852
 msgid "Rename…"
 msgstr "crwdns15789:0crwdne15789:0"
 
-#: packages/application-extension/src/index.ts:733
+#: packages/application-extension/src/index.ts:733 packages/application-extension/src/index.ts:872
 msgid "Rename Error"
 msgstr "crwdns29526:0crwdne29526:0"
 
-#: packages/application-extension/src/index.ts:735
+#: packages/application-extension/src/index.ts:735 packages/application-extension/src/index.ts:874
 msgid "An error occurred while renaming the file."
 msgstr "crwdns29528:0crwdne29528:0"
 
-#: packages/application-extension/src/index.ts:795
+#: packages/application-extension/src/index.ts:795 packages/application-extension/src/index.ts:934
 msgid "Show Header"
 msgstr "crwdns15791:0crwdne15791:0"
-
-#: packages/application-extension/src/index.ts:892
-msgid "Show %1 in the left sidebar"
-msgstr "crwdns15793:0%1crwdne15793:0"
-
-#: packages/application-extension/src/index.ts:897
-msgid "Show %1 in the right sidebar"
-msgstr "crwdns15795:0%1crwdne15795:0"
-
-#: packages/application-extension/src/index.ts:902
-msgid "Show %1 in the sidebar"
-msgstr "crwdns15797:0%1crwdne15797:0"
 
 #: packages/application/src/panelhandler.ts:95
 msgid "Collapse side panel"
 msgstr "crwdns30709:0crwdne30709:0"
 
-#: packages/application/src/shell.ts:274 packages/application/src/shell.ts:278
+#: packages/application/src/shell.ts:274 packages/application/src/shell.ts:278 packages/application/src/shell.ts:282 packages/application/src/shell.ts:286
 msgid "Collapse %1 side panel"
 msgstr "crwdns15805:0%1crwdne15805:0"
 
-#: packages/console-extension/src/index.ts:169
+#: packages/console-extension/src/index.ts:169 packages/console-extension/src/index.ts:173
 msgid "Open a scratchpad console"
 msgstr "crwdns30711:0crwdne30711:0"
 
-#: packages/console-extension/src/index.ts:170
+#: packages/console-extension/src/index.ts:170 packages/console-extension/src/index.ts:174
 msgid "Scratchpad console"
 msgstr "crwdns30713:0crwdne30713:0"
 
-#: packages/console-extension/src/index.ts:218
+#: packages/console-extension/src/index.ts:218 packages/console-extension/src/index.ts:222
 msgid "Console"
 msgstr "crwdns30715:0crwdne30715:0"
 
-#: packages/console-extension/src/index.ts:230
+#: packages/console-extension/src/index.ts:230 packages/console-extension/src/index.ts:234
 msgid "Whether the command is executed from the palette"
 msgstr "crwdns30717:0crwdne30717:0"
 
-#: packages/console-extension/src/index.ts:236
+#: packages/console-extension/src/index.ts:236 packages/console-extension/src/index.ts:240
 msgid "Whether the command is executed from the menu"
 msgstr "crwdns30719:0crwdne30719:0"
 
-#: packages/help-extension/src/index.tsx:115 packages/lab-extension/src/index.ts:261
+#: packages/console-extension/src/index.ts:251
+msgid "Notebook Console"
+msgstr "crwdns31159:0crwdne31159:0"
+
+#: packages/help-extension/src/index.tsx:103 packages/help-extension/src/index.tsx:115 packages/lab-extension/src/index.ts:261 packages/lab-extension/src/index.ts:265
 msgid "Help"
 msgstr "crwdns15813:0crwdne15813:0"
 
-#: packages/help-extension/src/index.tsx:118
+#: packages/help-extension/src/index.tsx:106 packages/help-extension/src/index.tsx:118
 msgid "About %1"
 msgstr "crwdns15821:0%1crwdne15821:0"
 
-#: packages/help-extension/src/index.tsx:130
+#: packages/help-extension/src/index.tsx:118 packages/help-extension/src/index.tsx:130
 msgid "JUPYTER NOTEBOOK ON GITHUB"
 msgstr "crwdns15823:0crwdne15823:0"
 
-#: packages/help-extension/src/index.tsx:131
+#: packages/help-extension/src/index.tsx:119 packages/help-extension/src/index.tsx:131
 msgid "CONTRIBUTOR LIST"
 msgstr "crwdns15825:0crwdne15825:0"
 
-#: packages/help-extension/src/index.tsx:152
+#: packages/help-extension/src/index.tsx:140 packages/help-extension/src/index.tsx:152
 msgid "Version: %1"
 msgstr "crwdns15807:0%1crwdne15807:0"
+
+#: packages/help-extension/src/index.tsx:141
+msgid "© 2021-%1 Jupyter Notebook Contributors"
+msgstr "crwdns31161:0%1crwdne31161:0"
 
 #: packages/help-extension/src/index.tsx:153
 msgid "© 2021-2026 Jupyter Notebook Contributors"
 msgstr "crwdns30767:0crwdne30767:0"
 
-#: packages/help-extension/src/index.tsx:169
+#: packages/help-extension/src/index.tsx:160 packages/help-extension/src/index.tsx:169 packages/help-extension/src/index.tsx:227
 msgid "Dismiss"
 msgstr "crwdns15811:0crwdne15811:0"
 
-#: packages/lab-extension/src/index.ts:108
+#: packages/help-extension/src/index.tsx:178
+msgid "About Jupyter"
+msgstr "crwdns31163:0crwdne31163:0"
+
+#: packages/help-extension/src/index.tsx:190
+msgid "ABOUT PROJECT JUPYTER"
+msgstr "crwdns31165:0crwdne31165:0"
+
+#: packages/help-extension/src/index.tsx:191
+msgid "JUPYTER COMMUNITY"
+msgstr "crwdns31167:0crwdne31167:0"
+
+#: packages/help-extension/src/index.tsx:212
+msgid "Project Jupyter exists to develop open-source software, open standards, and services for interactive computing across dozens of programming languages."
+msgstr "crwdns31169:0crwdne31169:0"
+
+#: packages/help-extension/src/index.tsx:252
+msgid "Markdown Reference"
+msgstr "crwdns31171:0crwdne31171:0"
+
+#: packages/help-extension/src/index.tsx:256
+msgid "Documentation"
+msgstr "crwdns31173:0crwdne31173:0"
+
+#: packages/lab-extension/src/index.ts:108 packages/lab-extension/src/index.ts:112
 msgid "Notebook"
 msgstr "crwdns15915:0crwdne15915:0"
 
-#: packages/lab-extension/src/index.ts:109 packages/lab-extension/src/index.ts:119 packages/lab-extension/src/index.ts:129
+#: packages/lab-extension/src/index.ts:109 packages/lab-extension/src/index.ts:113 packages/lab-extension/src/index.ts:119 packages/lab-extension/src/index.ts:123 packages/lab-extension/src/index.ts:129 packages/lab-extension/src/index.ts:133
 msgid "Open in %1"
 msgstr "crwdns15917:0%1crwdne15917:0"
 
-#: packages/lab-extension/src/index.ts:118
+#: packages/lab-extension/src/index.ts:118 packages/lab-extension/src/index.ts:122
 msgid "JupyterLab"
 msgstr "crwdns15919:0crwdne15919:0"
 
-#: packages/lab-extension/src/index.ts:128
+#: packages/lab-extension/src/index.ts:128 packages/lab-extension/src/index.ts:132
 msgid "NbClassic"
 msgstr "crwdns15977:0crwdne15977:0"
+
+#: packages/lab-extension/src/index.ts:198
+msgid "Other"
+msgstr "crwdns31175:0crwdne31175:0"
 
 #: packages/lab-extension/src/index.ts:223
 msgid "Open in..."
 msgstr "crwdns15921:0crwdne15921:0"
 
-#: packages/lab-extension/src/index.ts:264
+#: packages/lab-extension/src/index.ts:227
+msgid "Open in…"
+msgstr "crwdns31177:0crwdne31177:0"
+
+#: packages/lab-extension/src/index.ts:264 packages/lab-extension/src/index.ts:268
 msgid "Launch Jupyter Notebook File Browser"
 msgstr "crwdns15829:0crwdne15829:0"
 
-#: packages/notebook-extension/src/index.ts:150
+#: packages/notebook-extension/src/index.ts:150 packages/notebook-extension/src/index.ts:158
 msgid "Last Checkpoint: %1"
 msgstr "crwdns15833:0%1crwdne15833:0"
 
-#: packages/notebook-extension/src/index.ts:280
+#: packages/notebook-extension/src/index.ts:280 packages/notebook-extension/src/index.ts:288
 msgid "Close and Shut Down Notebook…"
 msgstr "crwdns30723:0crwdne30723:0"
 
-#: packages/notebook-extension/src/index.ts:281
+#: packages/notebook-extension/src/index.ts:281 packages/notebook-extension/src/index.ts:289
 msgid "Close and Shut Down Notebook"
 msgstr "crwdns15987:0crwdne15987:0"
 
-#: packages/notebook-extension/src/index.ts:285
+#: packages/notebook-extension/src/index.ts:285 packages/notebook-extension/src/index.ts:293
 msgid "the notebook"
 msgstr "crwdns30725:0crwdne30725:0"
 
-#: packages/notebook-extension/src/index.ts:287
+#: packages/notebook-extension/src/index.ts:287 packages/notebook-extension/src/index.ts:295
 msgid "Shut down the notebook?"
 msgstr "crwdns30727:0crwdne30727:0"
 
-#: packages/notebook-extension/src/index.ts:288
+#: packages/notebook-extension/src/index.ts:288 packages/notebook-extension/src/index.ts:296
 msgid "Are you sure you want to close \"%1\"?"
 msgstr "crwdns30729:0%1crwdne30729:0"
 
-#: packages/notebook-extension/src/index.ts:291
+#: packages/notebook-extension/src/index.ts:291 packages/notebook-extension/src/index.ts:299
 msgid "Shut Down"
 msgstr "crwdns30731:0crwdne30731:0"
 
-#: packages/notebook-extension/src/index.ts:333
+#: packages/notebook-extension/src/index.ts:333 packages/notebook-extension/src/index.ts:341
 msgid "Open…"
 msgstr "crwdns29328:0crwdne29328:0"
 
-#: packages/notebook-extension/src/index.ts:405
+#: packages/notebook-extension/src/index.ts:405 packages/notebook-extension/src/index.ts:416
 msgid "Enable Full Width Notebook"
 msgstr "crwdns29330:0crwdne29330:0"
 
-#: packages/notebook-extension/src/index.ts:778
+#: packages/notebook-extension/src/index.ts:436 packages/notebook-extension/src/index.ts:873
+msgid "Notebook Operations"
+msgstr "crwdns31179:0crwdne31179:0"
+
+#: packages/notebook-extension/src/index.ts:534
+msgid "Kernel Unknown"
+msgstr "crwdns31181:0crwdne31181:0"
+
+#: packages/notebook-extension/src/index.ts:535
+msgid "Kernel Starting"
+msgstr "crwdns31183:0crwdne31183:0"
+
+#: packages/notebook-extension/src/index.ts:536
+msgid "Kernel Idle"
+msgstr "crwdns31185:0crwdne31185:0"
+
+#: packages/notebook-extension/src/index.ts:537
+msgid "Kernel Busy"
+msgstr "crwdns31187:0crwdne31187:0"
+
+#: packages/notebook-extension/src/index.ts:538
+msgid "Kernel Terminating"
+msgstr "crwdns31189:0crwdne31189:0"
+
+#: packages/notebook-extension/src/index.ts:539
+msgid "Kernel Restarting"
+msgstr "crwdns31191:0crwdne31191:0"
+
+#: packages/notebook-extension/src/index.ts:540
+msgid "Kernel Autorestarting"
+msgstr "crwdns31193:0crwdne31193:0"
+
+#: packages/notebook-extension/src/index.ts:541
+msgid "Kernel Dead"
+msgstr "crwdns31195:0crwdne31195:0"
+
+#: packages/notebook-extension/src/index.ts:542
+msgid "Kernel Connected"
+msgstr "crwdns31197:0crwdne31197:0"
+
+#: packages/notebook-extension/src/index.ts:543
+msgid "Kernel Connecting"
+msgstr "crwdns31199:0crwdne31199:0"
+
+#: packages/notebook-extension/src/index.ts:544
+msgid "Kernel Disconnected"
+msgstr "crwdns31201:0crwdne31201:0"
+
+#: packages/notebook-extension/src/index.ts:545
+msgid "Kernel Initializing"
+msgstr "crwdns31203:0crwdne31203:0"
+
+#: packages/notebook-extension/src/index.ts:778 packages/notebook-extension/src/index.ts:831
 msgid "Edit Notebook Metadata"
 msgstr "crwdns16874:0crwdne16874:0"
 
@@ -540,27 +672,31 @@ msgstr "crwdns16874:0crwdne16874:0"
 msgid "Advanced Tools"
 msgstr "crwdns16876:0crwdne16876:0"
 
-#: packages/notebook-extension/src/index.ts:856
+#: packages/notebook-extension/src/index.ts:836
+msgid "Notebook Tools"
+msgstr "crwdns31205:0crwdne31205:0"
+
+#: packages/notebook-extension/src/index.ts:856 packages/notebook-extension/src/index.ts:910
 msgid "Table of Contents"
 msgstr "crwdns30733:0crwdne30733:0"
 
-#: packages/notebook-extension/src/index.ts:899
+#: packages/notebook-extension/src/index.ts:899 packages/notebook-extension/src/index.ts:953
 msgid "Debugger Panel"
 msgstr "crwdns30735:0crwdne30735:0"
 
-#: packages/notebook-extension/src/trusted.tsx:78
+#: packages/notebook-extension/src/trusted.tsx:78 packages/notebook-extension/src/trusted.tsx:85
 msgid "JavaScript enabled for notebook display"
 msgstr "crwdns15835:0crwdne15835:0"
 
-#: packages/notebook-extension/src/trusted.tsx:79
+#: packages/notebook-extension/src/trusted.tsx:79 packages/notebook-extension/src/trusted.tsx:86
 msgid "JavaScript disabled for notebook display"
 msgstr "crwdns15837:0crwdne15837:0"
 
-#: packages/notebook-extension/src/trusted.tsx:82
+#: packages/notebook-extension/src/trusted.tsx:82 packages/notebook-extension/src/trusted.tsx:89
 msgid "Not Trusted"
 msgstr "crwdns15839:0crwdne15839:0"
 
-#: packages/notebook-extension/src/trusted.tsx:82
+#: packages/notebook-extension/src/trusted.tsx:82 packages/notebook-extension/src/trusted.tsx:89
 msgid "Trusted"
 msgstr "crwdns15841:0crwdne15841:0"
 
@@ -568,23 +704,27 @@ msgstr "crwdns15841:0crwdne15841:0"
 msgid "Select items to perform actions on them."
 msgstr "crwdns15941:0crwdne15941:0"
 
-#: packages/tree-extension/src/index.ts:381
+#: packages/tree-extension/src/index.ts:123 packages/tree-extension/src/index.ts:93
+msgid "New"
+msgstr "crwdns15853:0crwdne15853:0"
+
+#: packages/tree-extension/src/index.ts:361 packages/tree-extension/src/index.ts:381
 msgid "Files"
 msgstr "crwdns15843:0crwdne15843:0"
 
-#: packages/tree-extension/src/index.ts:383
+#: packages/tree-extension/src/index.ts:363 packages/tree-extension/src/index.ts:383
 msgid "File Browser Section"
 msgstr "crwdns15845:0crwdne15845:0"
 
-#: packages/tree-extension/src/index.ts:397
+#: packages/tree-extension/src/index.ts:377 packages/tree-extension/src/index.ts:397
 msgid "Upload"
 msgstr "crwdns15847:0crwdne15847:0"
 
-#: packages/tree-extension/src/index.ts:415
+#: packages/tree-extension/src/index.ts:395 packages/tree-extension/src/index.ts:415
 msgid "Running"
 msgstr "crwdns15851:0crwdne15851:0"
 
-#: packages/tree-extension/src/index.ts:93
-msgid "New"
-msgstr "crwdns15853:0crwdne15853:0"
+#: packages/tree-extension/src/index.ts:98
+msgid "Terminal"
+msgstr "crwdns31207:0crwdne31207:0"
 
